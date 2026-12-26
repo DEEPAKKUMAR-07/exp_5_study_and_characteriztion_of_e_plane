@@ -70,4 +70,4 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 
 The characteristics of the E-plane tee were studied.
 
-<img width="1600" height="742" alt="image" src="https://github.com/user-attachments/assets/7574b9a0-92e5-4aa1-96e6-aa2d0ecac826" />
+
